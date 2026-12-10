@@ -33,3 +33,11 @@ deno_ast = { version = "0.53.3", features = [
 jni = "0.22.3"
 num-bigint = "0.4.6"
 anyhow = "1.0.102"
+
+[patch.crates-io]
+swc_atoms = { git = "https://github.com/l-schulte/swc.git", branch = "patch-swc-ecma-parser-27.0.7" }
+swc_common = { git = "https://github.com/l-schulte/swc.git", branch = "patch-swc-ecma-parser-27.0.7" }
+swc_ecma_ast = { git = "https://github.com/l-schulte/swc.git", branch = "patch-swc-ecma-parser-27.0.7" }
+swc_ecma_lexer = { git = "https://github.com/l-schulte/swc.git", branch = "patch-swc-ecma-parser-27.0.7" }
+swc_ecma_parser = { git = "https://github.com/l-schulte/swc.git", branch = "patch-swc-ecma-parser-27.0.7" }
+swc_visit = { git = "https://github.com/l-schulte/swc.git", branch = "patch-swc-ecma-parser-27.0.7" }
